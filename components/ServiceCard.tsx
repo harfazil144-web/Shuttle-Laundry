@@ -1,0 +1,2 @@
+import { Clock } from "lucide-react";
+export default function ServiceCard({title,price,time,desc}:{title:string;price:string;time:string;desc:string}){return <div className="rounded-3xl border border-blue-100 bg-white p-6 shadow-soft transition hover:-translate-y-1"><h3 className="text-xl font-bold text-gray-900">{title}</h3><p className="mt-3 text-3xl font-extrabold text-primary-700">{price}</p><p className="mt-3 flex items-center gap-2 text-sm text-gray-500"><Clock size={16}/>{time}</p><p className="mt-4 text-gray-600">{desc}</p></div>}

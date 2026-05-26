@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function AdminSidebar(){return <aside className="rounded-3xl bg-primary-700 p-5 text-white md:min-h-[760px]"><h2 className="text-xl font-bold">Admin Panel</h2><p className="mt-1 text-sm text-blue-100">Shuttle Laundry</p><div className="mt-8 grid gap-3"><Link href="/admin/dashboard" className="rounded-2xl bg-white/15 px-4 py-3">Dashboard</Link><Link href="/tracking" className="rounded-2xl bg-white/10 px-4 py-3">Cek Tracking</Link><Link href="/" className="rounded-2xl bg-white/10 px-4 py-3">Website</Link></div></aside>}

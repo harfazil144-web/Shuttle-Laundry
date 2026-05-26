@@ -1,0 +1,1 @@
+export default function StatsCard({title,value,sub}:{title:string;value:string|number;sub:string}){return <div className="rounded-3xl bg-white p-5 shadow-soft"><p className="text-sm text-gray-500">{title}</p><p className="mt-2 text-3xl font-extrabold text-primary-700">{value}</p><p className="mt-1 text-xs text-gray-400">{sub}</p></div>}

@@ -1,0 +1,4 @@
+import Link from "next/link";
+import { Shirt, Menu } from "lucide-react";
+const links=[['/','Home'],['/tracking','Tracking'],['/layanan','Layanan'],['/tentang','Tentang'],['/faq','FAQ'],['/kontak','Kontak'],['/admin/login','Admin']];
+export default function Navbar(){return <header className="sticky top-0 z-50 border-b border-blue-100 bg-white/90 backdrop-blur"><nav className="container-page flex h-16 items-center justify-between"><Link href="/" className="flex items-center gap-2 font-bold text-primary-700"><span className="rounded-2xl bg-primary-600 p-2 text-white"><Shirt size={20}/></span>Shuttle Laundry</Link><div className="hidden items-center gap-5 text-sm font-medium text-gray-600 md:flex">{links.map(([h,l])=><Link className="hover:text-primary-700" href={h} key={h}>{l}</Link>)}</div><Link href="/tracking" className="rounded-2xl bg-primary-600 px-4 py-2 text-sm font-semibold text-white md:hidden"><Menu size={18}/></Link></nav></header>}
